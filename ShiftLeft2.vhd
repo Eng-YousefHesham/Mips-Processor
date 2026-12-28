@@ -1,0 +1,18 @@
+--made by michael
+library IEEE;
+use IEEE.STD_LOGIC_1164.all;
+use IEEE.NUMERIC_STD.all;
+
+entity ShiftLeft2 is
+  port (
+    din  : in std_logic_vector(31 downto 0);
+    dout : out std_logic_vector(31 downto 0)
+  );
+end ShiftLeft2;
+
+architecture Behavioral of ShiftLeft2 is
+begin
+
+  dout <= din(29 downto 0) & "00";
+
+end Behavioral;
